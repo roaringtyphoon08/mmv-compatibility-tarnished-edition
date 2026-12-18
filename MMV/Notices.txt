@@ -1,0 +1,26 @@
+Tarnished 0.3.8 MMV compatibility tool, 2026-12-17
+The combined .NET conversion program is distributed under the GNU General
+Public License version 3. See licenses/SoulsFormats-GPL-3.0.txt. The source
+of the conversion program and the Smithbox/Andre SoulsFormats fork is in
+source/Compat and source/SoulsFormats. Smithbox and other independent
+dependencies retain the licenses and notices provided in licenses/.
+The private .NET runtime has its notices under engine/dotnet/.
+
+With the .NET 10 SDK, build the projects with
+  dotnet build source/SoulsFormats/Andre.SoulsFormats.csproj -c Release
+  dotnet build source/Compat/Compat.csproj -c Release
+The converter project references engine/Andre.SoulsFormats.dll. To use the
+rebuilt library, copy its output into engine/ first. The library project
+lists its NuGet dependencies. The supplied library is the same fork used
+by version 0.3.8. Its Oodle 2.9 wrapper uses the full native options structure
+and default-option arguments. Unused console conversion and the
+SecretHeaderizer and parameter-definition export helpers are excluded.
+Native archive decryption build and copy steps are omitted. Compression
+uses the local Nightreign installation's checked library where needed.
+
+The launcher calls Start.ps1, then the managed tool. The tool reads
+engine/rules.json and engine/checks.json to resolve file conflicts and
+verify inputs and results. These files contain metadata only. No original
+MMV files, Tarnished game payload, saves or game libraries are included.
+The generated combined files and game data belong to their respective
+owners. This is an independent compatibility patch.
