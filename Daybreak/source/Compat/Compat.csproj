@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><UseAppHost>false</UseAppHost><DebugType>None</DebugType><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup><ItemGroup><Reference Include="Andre.SoulsFormats"><HintPath>../../engine/Andre.SoulsFormats.dll</HintPath></Reference>
+  <Reference Include="HKLib"><HintPath>../../engine/HKLib.dll</HintPath></Reference>
+  <Reference Include="HKLib.Reflection"><HintPath>../../engine/HKLib.Reflection.dll</HintPath></Reference>
+  <Reference Include="HKLib.Serialization"><HintPath>../../engine/HKLib.Serialization.dll</HintPath></Reference>
+  <Content Include="../../engine/Res/HavokTypeRegistryNightreign.xml"><Link>Res/HavokTypeRegistryNightreign.xml</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content><Content Include="../../engine/Res/HavokTypeRegistry20180100.xml"><Link>Res/HavokTypeRegistry20180100.xml</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content></ItemGroup></Project>

@@ -1,0 +1,48 @@
+Tarnished Edition 0.4.0 + Daybreak 2.1.9 Hotfix 1
+Compatibility patch v10 | Offline, Windows, English
+
+Start in a fresh Tarnished 0.4.0 folder. Both the standalone and the
+installer build are supported. Daybreak requires The Forsaken Hollows.
+Back up your save and companion files before changing mods. Keep your
+previous installation separate until you have tested the new one.
+
+Install
+1. Put the original, unopened Daybreak 2.1.9 Hotfix 1 ZIP next to
+   Launch.cmd in your installed Tarnished folder. Leave at least 17 GiB
+   free on that drive after copying it.
+2. Extract this patch into that same folder. Allow Launch.cmd to be replaced.
+   The Daybreak folder, Remove Daybreak.cmd and Launch.cmd belong side by side.
+3. Run Launch.cmd as usual. The first launch builds and verifies a separate
+   Daybreak-Combined folder. Shader and texture processing can take several
+   minutes. Leave the window open until it finishes.
+
+Future launches reuse the combined files. You can move the Daybreak ZIP
+after the first successful build. The patch never needs a Tarnished installer
+ZIP. Always launch from Launch.cmd. Do not run the Daybreak loader or save
+copier for this setup.
+
+What changes
+The patch uses Daybreak's maps, encounters and rewards with Tarnished's
+player, installed customization menus, movesets and offline CHR_TARNISHED.sl2 profile.
+Shared weapon drops use the Tarnished version where a matching port exists.
+Daybreak-exclusive player actions and unusual rewards need gameplay testing.
+Daybreak's optional DLLs, server tools, title screens and matching menu
+are excluded. Custom boss audio, drop glows and configurable encounter
+odds that depend on those DLLs may be missing. Use English for merged text.
+
+Check or remove
+Run Launch.cmd --verify from a terminal to verify every combined file
+without starting Nightreign. Launch.cmd --check-only prepares the files
+and checks for readiness without starting the game. If interrupted, leave
+the backup in place and retry after the first window closes.
+
+Close the game and run Remove Daybreak.cmd before updating either mod.
+It verifies the generated files, restores your original profile and launcher,
+and keeps your saves, ZIP and original mod folder. If verification reports
+a modified file, back up your changes before trying again. After successful
+removal you can delete the Daybreak and Daybreak Patch folders, this text
+file and Remove Daybreak.cmd.
+
+This independent patch contains code, rules, checksums and software
+dependencies. Download both mods separately. Keep the combined files and
+local backups private.

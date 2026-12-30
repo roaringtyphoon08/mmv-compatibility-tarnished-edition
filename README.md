@@ -1,51 +1,27 @@
-# mmv-compatibility-tarnished-edition
-The compatibility patch for MMV for the Elden Ring Nightreign Tarnished Edition Mod.
+# Daybreak compatibility for Tarnished Edition
 
-Use this patch with Tarnished 0.3.8. If you installed a new copy of
-Tarnished, follow the steps below.
+**Tarnished 0.4.0 · Daybreak 2.1.9 Hotfix 1 · Patch v10**
 
-Install instructions:
+[Download the patch ZIP](https://github.com/roaringtyphoon08/mmv-compatibility-tarnished-edition/releases/download/Ver0.4.0/Tarnished-0.4.0-Daybreak-2.1.9-Hotfix1-v10.zip)
 
-1. Close Nightreign. Extract this patch into the installed Tarnished folder
-   that contains Launch.cmd and install-receipt.json. Accept replacement
-   of Launch.cmd. Keep your mod folder as it is.
-2. Put the original More Map Variations 2.1.8 hotfix 3 ZIP beside Launch.cmd.
-   Leave that ZIP compressed. Its filename can vary.
-3. Double-click Launch.cmd. The first run checks your downloads, combines
-   the files and starts Tarnished offline. Allow 14 GiB free for preparation.
-   Textures and shaders may take several minutes each. Leave the window open.
+Daybreak was previously called More Map Variations (MMV). This patch combines Daybreak's maps and encounters with Tarnished's character, equipment, movesets and offline save. It builds the combined files on your PC. Download both mods separately.
 
-Download More Map Variations separately from the authors at
-https://www.nexusmods.com/eldenringnightreign/mods/578
-Follow the mod's game and DLC requirements. Use its original 2.1.8.3 ZIP.
-Different versions need a compatible patch, so you'll have to wait for me to update.
+## Before you start
 
-After the first successful launch, you can move the MMV ZIP elsewhere.
-Launch.cmd reuses the combined files. No original Tarnished installer ZIP,
-separate runtime installation, file picker or extra setup command is needed.
+- Install [Tarnished Edition 0.4.0](https://github.com/roaringtyphoon08/nightreign-tarnished-edition/releases/tag/Ver0.4.0) in its own folder. The installer and standalone editions both work.
+- Download the original [Daybreak](https://www.nexusmods.com/eldenringnightreign/mods/578) **2.1.9 Hotfix 1** ZIP. Daybreak requires **The Forsaken Hollows**. Use English for the merged text.
+- Close the game and launcher. Back up your offline save and companion files. Use a fresh installation if you have an older MMV patch.
 
-Before experimenting with mods, back up your Tarnished save and companion
-files. The patch keeps the existing offline CHR_TARNISHED.sl2 profile.
-It preserves the original mod folder. It uses Tarnished's player animations
-and resolves shared attack IDs in favor of Tarnished. It excludes MMV's
-server tools, alternate save profile and custom item glow DLL. Use only
-the included offline launch path.
+## Install
 
-Removal
-Close the game and run Remove MMV.cmd before replacing either mod. It restores
-the original 0.3.8 launcher and profile and checks the generated files
-before removing them. It leaves your ZIP and saves alone. If files have
-changed, read the message before proceeding. Once removal succeeds, you can
-delete the MMV and MMV Patch folders, Remove MMV.cmd and this text file.
+1. Put the unopened Daybreak ZIP beside the installed `Launch.cmd` and `install-receipt.json`. Leave at least **17 GiB free** on that drive after copying it.
+2. Extract the **patch ZIP** into that folder. Allow it to replace `Launch.cmd`. The `Daybreak` folder and `Remove Daybreak.cmd` should sit beside it.
+3. Open `Launch.cmd`. The first launch builds and checks `Daybreak-Combined`. Textures and shaders can take several minutes each. Keep the window open.
 
-Troubleshooting
-If the game fails to start, check the message in the launch window.
-For a full check without starting the game, run Launch.cmd --verify from
-this folder. The normal launcher checks file sizes and the shared files.
-A full check verifies every combined file and can take longer. If setup
-was interrupted, keep the profile backup. Close any preparation window,
-then retry Launch.cmd. Use Remove MMV.cmd to return to standalone play.
+Future launches reuse the combined files. You can move the original Daybreak ZIP after the first successful launch. You won't need the original Tarnished installer ZIP. Use only the Tarnished launcher for offline play. Skip Daybreak's own loader and save copier.
 
-This patch contains compatibility code, hashes, rules and software
-dependencies. All game and mod assets are obtained from your own files.
+## Verify or remove
 
+Run `Launch.cmd --check-only` to prepare the patch without starting the game or `Launch.cmd --verify` for a full check. Close the game and run `Remove Daybreak.cmd` before updating either mod. This restores the original profile and launcher and keeps your saves. Keep the backup folder in place if preparation is interrupted.
+
+The patch excludes Daybreak's optional DLLs and online tools. Custom boss audio, drop glows and encounter settings that depend on those DLLs may be unavailable. See [the installation notes](Daybreak%20-%20Read%20Me.txt) for details.
